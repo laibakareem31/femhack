@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sahulat | Book trusted home services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container py-2 d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <a href="#home" class="logo">
+                <div class="mark"><i class="bi bi-house-heart-fill"></i></div>Sahu<span>lat</span>
+            </a>
+            <nav aria-label="Main">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#providers">Providers</a></li>
+                    <li><a href="#my-bookings">My Bookings</a></li>
+                    <li><a href="#booking" class="btn btn-sahulat py-1">Book Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <h1>Ghar ki har service, ek jagah.</h1>
+                        <p class="fs-5 my-3">Verified electrician, plumber, AC technician aur cleaners. Book karein,
+                            price dekhein,
+                            aur apne ghar par bulayein.</p>
+                        <form class="search" action="#providers" method="get" role="search">
+                            <label for="q" class="visually-hidden">Search a service</label>
+                            <input id="q" name="q" class="form-control" type="search"
+                                placeholder="e.g. AC service in DHA">
+                            <button class="btn btn-sahulat" type="submit"><i class="bi bi-search"></i> Search</button>
+                        </form>
+                        <p class="trust mt-4 mb-0">
+                            <span><i class="bi bi-patch-check-fill"></i> Verified providers</span>
+                            <span><i class="bi bi-cash-coin"></i> Clear PKR prices</span>
+                            <span><i class="bi bi-clock-history"></i> Same-day slots</span>
+                        </p>
+                    </div>
+                    <div class="col-lg-6">
+                        <img class="hero-img" src="/image/slide-2m.jpg"
+                            alt="Home service professional cleaning a living room">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section id="services">
+            <div class="container">
+                <h2>What do you need today?</h2>
+                <p class="section-sub mb-4">Home Services is live. More Sahulat services are on the way.</p>
+                <div class="row g-4">
+                    <div class="col-sm-6 col-lg-3">
+                        <a class="cat-card" href="#providers">
+                            <div class="ico" style="background:var(--green)"><i class="bi bi-tools"></i></div>
+                            <h3>Home Services</h3>
+                            <p class="mb-0">Electrician, plumber, AC, cleaning and more.</p>
+                        </a>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="cat-card">
+                            <div class="ico" style="background:var(--blue)"><i class="bi bi-heart-pulse"></i></div>
+                            <h3>Health </h3>
+                            <p class="mb-0">Doctor appointments and lab tests.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="cat-card">
+                            <div class="ico" style="background:var(--fresh)"><i class="bi bi-receipt"></i></div>
+                            <h3>Bills </h3>
+                            <p class="mb-0">Pay utility bills and mobile top-ups.</p>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-lg-3">
+                        <div class="cat-card">
+                            <div class="ico" style="background:var(--ink)"><i class="bi bi-mortarboard"></i></div>
+                            <h3>Education </h3>
+                            <p class="mb-0">Home tutors for every class.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROVIDERS -->
+        <section class="bg-mint" id="providers">
+            <div class="container">
+                <h2>Trusted providers in Karachi</h2>
+                <p class="section-sub mb-4">Filter by service and area, open a profile, then book.</p>
+
+                <div class="filter-wrap">
+                    <input type="radio" class="visually-hidden" name="cat" id="c-all" checked>
+                    <input type="radio" class="visually-hidden" name="cat" id="c-elec">
+                    <input type="radio" class="visually-hidden" name="cat" id="c-plumb">
+                    <input type="radio" class="visually-hidden" name="cat" id="c-ac">
+                    <input type="radio" class="visually-hidden" name="cat" id="c-clean">
+                    <input type="radio" class="visually-hidden" name="cat" id="c-carp">
+                    <input type="radio" class="visually-hidden" name="cat" id="c-paint">
+                    <input type="radio" class="visually-hidden" name="area" id="a-all" checked>
+                    <input type="radio" class="visually-hidden" name="area" id="a-gulshan">
+                    <input type="radio" class="visually-hidden" name="area" id="a-dha">
+                    <input type="radio" class="visually-hidden" name="area" id="a-clifton">
+                    <input type="radio" class="visually-hidden" name="area" id="a-nazimabad">
+
+                    <div class="filter-title">Service</div>
+                    <div class="pills pcats">
+                        <label for="c-all">All</label><label for="c-elec">Electrician</label><label
+                            for="c-plumb">Plumber</label>
+                        <label for="c-ac">AC Service</label><label for="c-clean">Home Tutoring</label><label
+                            for="c-carp">Learning Quran</label><label for="c-paint">Home Salon</label>
+                    </div>
+                    <div class="filter-title">Area</div>
+                    <div class="pills pareas">
+                        <label for="a-all">All areas</label><label for="a-gulshan">Gulshan</label><label
+                            for="a-dha">DHA</label>
+                        <label for="a-clifton">Clifton</label><label for="a-nazimabad">North Nazimabad</label>
+                    </div>
+
+                    <div class="row g-4 grid">
+                        <!-- 1 -->
+                        <div class="col-md-6 col-lg-4 pcol cat-elec area-gulshan area-nazimabad">
+                            <article class="pcard">
+                                <div class="d-flex gap-3 align-items-center mb-3">
+                                    <img src="/image/images.jfif" alt="Portrait of Ahmed Raza">
+                                    <div>
+                                        <h3 class="h5 mb-1">Ahmed Raza</h3><span class="verified"><i
+                                                class="bi bi-patch-check-fill"></i>
+                                            Verified</span>
+                                    </div>
+                                </div>
+                                <p class="mb-1"><strong>Electrician</strong> &middot; <span class="rating"><i
+                                            class="bi bi-star-fill"></i> 4.8</span></p>
+                                <p class="areas"><i class="bi bi-geo-alt"></i> Gulshan, North Nazimabad</p>
+                                <p class="price mt-auto">Rs 1,500 – 4,000</p>
+                                <a href="#pro-1" class="btn btn-outline-sahulat w-100">View profile</a>
+                            </article>
+                        </div>
+                        <!-- 2 -->
+                        <div class="col-md-6 col-lg-4 pcol cat-plumb area-dha area-clifton">
+                            <article class="pcard">
+                                <div class="d-flex gap-3 align-items-center mb-3">
+                                    <img src="/image/images (1).jfif" alt="Portrait of Bilal Hussain">
+                                    <div>
+                                        <h3 class="h5 mb-1">Bilal Hussain</h3><span class="verified"><i
+                                                class="bi bi-patch-check-fill"></i>
+                                            Verified</span>
+                                    </div>
+                                </div>
+                                <p class="mb-1"><strong>Plumber</strong> &middot; <span class="rating"><i
+                                            class="bi bi-star-fill"></i>
+                                        4.6</span></p>
+                                <p class="areas"><i class="bi bi-geo-alt"></i> DHA, Clifton</p>
+                                <p class="price mt-auto">Rs 1,200 – 3,500</p>
+                                <a href="#pro-2" class="btn btn-outline-sahulat w-100">View profile</a>
+                            </article>
+                        </div>
+                        <!-- 3 -->
+                        <div class="col-md-6 col-lg-4 pcol cat-ac area-dha area-gulshan">
+                            <article class="pcard">
+                                <div class="d-flex gap-3 align-items-center mb-3">
+                                    <img src="/image/ac-images-AR0LVjjEyauDwGkn.avif"
+                                        alt="Portrait of Sana Traders owner">
+                                    <div>
+                                        <h3 class="h5 mb-1">Ali khan</h3><span class="verified"><i
+                                                class="bi bi-patch-check-fill"></i>
+                                            Verified</span>
+                                    </div>
+                                </div>
+                                <p class="mb-1"><strong>AC Service</strong> &middot; <span class="rating"><i
+                                            class="bi bi-star-fill"></i> 4.9</span></p>
+                                <p class="areas"><i class="bi bi-geo-alt"></i> DHA, Gulshan</p>
+                                <p class="price mt-auto">Rs 2,500 – 6,500</p>
+                                <a href="#pro-3" class="btn btn-outline-sahulat w-100">View profile</a>
+                            </article>
+                        </div>
+                        <!-- 4 -->
+                        <div class="col-md-6 col-lg-4 pcol cat-clean area-clifton area-nazimabad">
+                            <article class="pcard">
+                                <div class="d-flex gap-3 align-items-center mb-3">
+                                    <img src="/image/Home-Tutors-in-Karachi-2.webp"
+                                        alt="Portrait of Clean Nest team lead">
+                                    <div>
+                                        <h3 class="h5 mb-1">Wajeeha Kareem</h3><span class="verified"><i
+                                                class="bi bi-patch-check-fill"></i>
+                                            Verified</span>
+                                    </div>
+                                </div>
+                                <p class="mb-1"><strong>Home Tutor</strong> &middot; <span class="rating"><i
+                                            class="bi bi-star-fill"></i> 4.7</span></p>
+                                <p class="areas"><i class="bi bi-geo-alt"></i> Clifton, North Nazimabad</p>
+                                <p class="price mt-auto">Rs 5,000 – 8,000</p>
+                                <a href="#pro-4" class="btn btn-outline-sahulat w-100">View profile</a>
+                            </article>
+                        </div>
+                        <!-- 5 -->
+                        <div class="col-md-6 col-lg-4 pcol cat-carp area-gulshan area-nazimabad">
+                            <article class="pcard">
+                                <div class="d-flex gap-3 align-items-center mb-3">
+                                    <img src="https://myqurantutor.com/wp-content/uploads/2025/09/female-quran-teacher.webp" alt="Portrait of Laiba Tanveer">
+                                    <div>
+                                        <h3 class="h5 mb-1">Laiba Tanveer</h3><span class="verified"><i
+                                                class="bi bi-patch-check-fill"></i>
+                                            Verified</span>
+                                    </div>
+                                </div>
+                                <p class="mb-1"><strong>Learning Quran</strong> &middot; <span class="rating"><i
+                                            class="bi bi-star-fill"></i>
+                                        4.5</span></p>
+                                <p class="areas"><i class="bi bi-geo-alt"></i> Gulshan, North Nazimabad</p>
+                                <p class="price mt-auto">Rs 4,000 – 9,000</p>
+                                <a href="#pro-5" class="btn btn-outline-sahulat w-100">View profile</a>
+                            </article>
+                        </div>
+                        <!-- 6 -->
+                        <div class="col-md-6 col-lg-4 pcol cat-paint area-dha area-clifton">
+                            <article class="pcard">
+                                <div class="d-flex gap-3 align-items-center mb-3">
+                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSekSxRnRF-un6OggEGsQh899z6u6zCequoEMFeZp77gQ&s=10"
+                                        alt="Portrait of Rangrez Painters owner">
+                                    <div>
+                                        <h3 class="h5 mb-1"> Uriba Afzal </h3><span class="verified"><i
+                                                class="bi bi-patch-check-fill"></i> Verified</span>
+                                    </div>
+                                </div>
+                                <p class="mb-1"><strong>Home Salon</strong> &middot; <span class="rating"><i
+                                            class="bi bi-star-fill"></i>
+                                        4.4</span></p>
+                                <p class="areas"><i class="bi bi-geo-alt"></i> DHA, Clifton</p>
+                                <p class="price mt-auto">Rs 8,000 – 20,000</p>
+                                <a href="#pro-6" class="btn btn-outline-sahulat w-100">View profile</a>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROFILE MODALS -->
+        <div class="pro-modal" id="pro-1" role="dialog" aria-label="Ahmed Raza profile">
+            <div class="pro-box">
+                <a class="pro-close" href="#providers" aria-label="Close">&times;</a>
+                <img class="pro-photo mb-3" src="/image/images.jfif" alt="Portrait of Ahmed Raza">
+                <h3>Ahmed Raza <span class="verified"><i class="bi bi-patch-check-fill"></i> Verified</span></h3>
+                <p class="mb-1"><strong>Electrician</strong> &middot; <span class="rating"><i
+                            class="bi bi-star-fill"></i>
+                        4.8</span></p>
+                <p><i class="bi bi-briefcase"></i> 6 years experience<br><i class="bi bi-geo-alt"></i> Gulshan, North
+                    Nazimabad
+                </p>
+                <p class="price">Rs 1,500 – 4,000</p>
+                <a href="#booking" class="btn btn-sahulat w-100">Book Now</a>
+            </div>
+        </div>
+        <div class="pro-modal" id="pro-2" role="dialog" aria-label="Bilal Hussain profile">
+            <div class="pro-box">
+                <a class="pro-close" href="#providers" aria-label="Close">&times;</a>
+                <img class="pro-photo mb-3" src="/image/images (1).jfif" alt="Portrait of Bilal Hussain">
+                <h3>Bilal Hussain <span class="verified"><i class="bi bi-patch-check-fill"></i> Verified</span></h3>
+                <p class="mb-1"><strong>Plumber</strong> &middot; <span class="rating"><i class="bi bi-star-fill"></i>
+                        4.6</span></p>
+                <p><i class="bi bi-briefcase"></i> 8 years experience<br><i class="bi bi-geo-alt"></i> DHA, Clifton</p>
+                <p class="price">Rs 1,200 – 3,500</p>
+                <a href="#booking" class="btn btn-sahulat w-100">Book Now</a>
+            </div>
+        </div>
+        <div class="pro-modal" id="pro-3" role="dialog" aria-label="Sana Traders profile">
+            <div class="pro-box">
+                <a class="pro-close" href="#providers" aria-label="Close">&times;</a>
+                <img class="pro-photo mb-3" src="/image/ac-images-AR0LVjjEyauDwGkn.avif"
+                    alt="Portrait of Sana Traders owner">
+                <h3>Ali Khan <span class="verified"><i class="bi bi-patch-check-fill"></i> Verified</span></h3>
+                <p class="mb-1"><strong>AC Service</strong> &middot; <span class="rating"><i
+                            class="bi bi-star-fill"></i>
+                        4.9</span></p>
+                <p><i class="bi bi-briefcase"></i> 10 years experience<br><i class="bi bi-geo-alt"></i> DHA, Gulshan</p>
+                <p class="price">Rs 2,500 – 6,500</p>
+                <a href="#booking" class="btn btn-sahulat w-100">Book Now</a>
+            </div>
+        </div>
+        <div class="pro-modal" id="pro-4" role="dialog" aria-label="Clean Nest profile">
+            <div class="pro-box">
+                <a class="pro-close" href="#providers" aria-label="Close">&times;</a>
+                <img class="pro-photo mb-3" src="image/Home-Tutors-in-Karachi-2.webp"
+                    alt="Portrait of Clean Nest team lead">
+                <h3>Wajeeha Kareem <span class="verified"><i class="bi bi-patch-check-fill"></i> Verified</span></h3>
+                <p class="mb-1"><strong>Home Tutor</strong> &middot; <span class="rating"><i
+                            class="bi bi-star-fill"></i>
+                        4.7</span></p>
+                <p><i class="bi bi-briefcase"></i> 5 years experience<br><i class="bi bi-geo-alt"></i> Clifton, North
+                    Nazimabad
+                </p>
+                <p class="price">Rs 3,000 – 8,000</p>
+                <a href="#booking" class="btn btn-sahulat w-100">Book Now</a>
+            </div>
+        </div>
+        <div class="pro-modal" id="pro-5" role="dialog" aria-label="Imran Khan profile">
+            <div class="pro-box">
+                <a class="pro-close" href="#providers" aria-label="Close">&times;</a>
+                <img class="pro-photo mb-3"
+                    src="https://myqurantutor.com/wp-content/uploads/2025/09/female-quran-teacher.webp"
+                    alt="Portrait of Laiba Tanveer">
+                <h3>Laiba Tanveer <span class="verified"><i class="bi bi-patch-check-fill"></i> Verified</span></h3>
+                <p class="mb-1"><strong>Learning Quran</strong> &middot; <span class="rating"><i
+                            class="bi bi-star-fill"></i>
+                        4.5</span></p>
+                <p><i class="bi bi-briefcase"></i> 12 years experience<br><i class="bi bi-geo-alt"></i> Gulshan, North
+                    Nazimabad
+                </p>
+                <p class="price">Rs 2,000 – 9,000</p>
+                <a href="#booking" class="btn btn-sahulat w-100">Book Now</a>
+            </div>
+        </div>
+        <div class="pro-modal" id="pro-6" role="dialog" aria-label="Rangrez Painters profile">
+            <div class="pro-box">
+                <a class="pro-close" href="#providers" aria-label="Close">&times;</a>
+                <img class="pro-photo mb-3" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSekSxRnRF-un6OggEGsQh899z6u6zCequoEMFeZp77gQ&s=10"
+                    alt="Portrait of Rangrez Painters owner">
+                <h3>Uriba Afzal <span class="verified"><i class="bi bi-patch-check-fill"></i> Verified</span></h3>
+                <p class="mb-1"><strong>Home Salon</strong> &middot; <span class="rating"><i class="bi bi-star-fill"></i>
+                        4.4</span></p>
+                <p><i class="bi bi-briefcase"></i> 7 years experience<br><i class="bi bi-geo-alt"></i> DHA, Clifton</p>
+                <p class="price">Rs 8,000 – 20,000</p>
+                <a href="#booking" class="btn btn-sahulat w-100">Book Now</a>
+            </div>
+        </div>
+
+        <!-- BOOKING FORM -->
+        <section id="booking">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h2>Book a service</h2>
+                        <p class="mb-4">Fill in the details below. Every field marked * is required.</p>
+
+                        <div class="success" id="success" role="status">
+                            <h3 class="h5"><i class="bi bi-check-circle-fill text-success"></i> Booking request sent!
+                            </h3>
+                            <p class="mb-2">Shukriya. Provider aap se jald phone par rabta karega.</p>
+                            <a href="#my-bookings" class="btn btn-sahulat btn-sm">See My Bookings</a>
+                        </div>
+
+                        <form class="form-card" action="#success" method="get">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label" for="name">Full name *</label>
+                                    <input class="form-control" id="name" name="name" type="text" required minlength="3"
+                                        placeholder="Ali Khan">
+                                    <div class="msg err">Please enter your full name (at least 3 letters).</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="phone">Phone *</label>
+                                    <input class="form-control" id="phone" name="phone" type="tel" required
+                                        pattern="03[0-9]{9}" placeholder="03001234567">
+                                    <div class="msg err">Enter an 11-digit mobile number starting with 03.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="service">Service *</label>
+                                    <select class="form-select" id="service" name="service" required>
+                                        <option value="">Choose a service</option>
+                                        <option>Electrician</option>
+                                        <option>Plumber</option>
+                                        <option>AC Service</option>
+                                        <option>Home Tutoring</option>
+                                        <option>Learning Quran</option>
+                                        <option>Home Salon</option>
+                                    </select>
+                                    <div class="msg err">Please choose a service.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="area">Area *</label>
+                                    <select class="form-select" id="area" name="area" required>
+                                        <option value="">Choose your area</option>
+                                        <option>Gulshan</option>
+                                        <option>DHA</option>
+                                        <option>Clifton</option>
+                                        <option>North Nazimabad</option>
+                                    </select>
+                                    <div class="msg err">Please choose your area.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="date">Date *</label>
+                                    <input class="form-control" id="date" name="date" type="date" required>
+                                    <div class="msg err">Please pick a date.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label" for="slot">Time slot *</label>
+                                    <select class="form-select" id="slot" name="slot" required>
+                                        <option value="">Choose a time</option>
+                                        <option>Morning (9am – 12pm)</option>
+                                        <option>Afternoon (12pm – 4pm)</option>
+                                        <option>Evening (4pm – 8pm)</option>
+                                    </select>
+                                    <div class="msg err">Please choose a time slot.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label" for="notes">Notes</label>
+                                    <textarea class="form-control" id="notes" name="notes" rows="3"
+                                        placeholder="House number, problem details..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-sahulat w-100 py-3" type="submit">Confirm booking</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MY BOOKINGS -->
+        <section class="bg-mint" id="my-bookings">
+            <div class="container">
+                <h2>My Bookings</h2>
+                <p class="mb-4">Sample bookings showing every status.</p>
+                <div class="row g-3">
+                    <div class="col-lg-6">
+                        <div class="bk d-flex justify-content-between align-items-center gap-2">
+                            <div><strong>AC Service</strong> &middot; Sana Traders<br><small>12 Dec, Morning &middot;
+                                    DHA</small>
+                            </div><span class="status s-pending">Pending</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="bk d-flex justify-content-between align-items-center gap-2">
+                            <div><strong>Electrician</strong> &middot; Ahmed Raza<br><small>14 Dec, Evening &middot;
+                                    Gulshan</small>
+                            </div><span class="status s-confirmed">Confirmed</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="bk d-flex justify-content-between align-items-center gap-2">
+                            <div><strong>Home Cleaning</strong> &middot; Clean Nest<br><small>2 Dec, Afternoon &middot;
+                                    Clifton</small></div><span class="status s-completed">Completed</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="bk d-flex justify-content-between align-items-center gap-2">
+                            <div><strong>Plumber</strong> &middot; Bilal Hussain<br><small>28 Nov, Morning &middot;
+                                    DHA</small></div>
+                            <span class="status s-cancelled">Cancelled</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-5"><a href="#home" class="logo text-white mb-2">
+                        <div class="mark"><i class="bi bi-house-heart-fill"></i></div>Sahulat
+                    </a>
+                    <p class="mt-2">One app for everyday services in Pakistan.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h5>Explore</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#providers">Providers</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-4">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-envelope"></i> hello@sahulat.example</li>
+                        <li><i class="bi bi-geo-alt"></i> Karachi, Pakistan</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="border-secondary">
+        </div>
+    </footer>
+</body>
+
+</html>
